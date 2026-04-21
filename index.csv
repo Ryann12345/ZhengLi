@@ -1,0 +1,11 @@
+﻿original_path,file_name,file_extension,file_type,file_size,modified_time,created_time,parent_directory,experiment_date,experiment_number,sample_number,version,extraction_status
+sample_data\2023-01-16_exp_002_sample_002_v2.0.txt,2023-01-16_exp_002_sample_002_v2.0.txt,.txt,Text,124,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-16,002,002,2.0,complete
+sample_data\20230115_exp001_sample001_v1.0.csv,20230115_exp001_sample001_v1.0.csv,.csv,CSV,120,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-15,001,001,1.0,complete
+sample_data\20230120_sample007.csv,20230120_sample007.csv,.csv,CSV,119,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-20,20230120,007,未知,partial
+sample_data\exp003_20230117_sample003.json,exp003_20230117_sample003.json,.json,JSON,116,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-17,003,003,未知,partial
+sample_data\exp006_sample006.csv,exp006_sample006.csv,.csv,CSV,111,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,未知,006,006,未知,partial
+sample_data\sample005_exp005_2023-01-19.png,sample005_exp005_2023-01-19.png,.png,Image,117,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-19,005,005,未知,partial
+sample_data\test_004_20230118_s004_v1.5.xlsx,test_004_20230118_s004_v1.5.xlsx,.xlsx,Excel,118,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,2023-01-18,004,004,1.5,complete
+sample_data\unknown_file.csv,unknown_file.csv,.csv,CSV,107,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data,未知,未知,未知,未知,partial
+sample_data\duplicates\duplicate_1.csv,duplicate_1.csv,.csv,CSV,120,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data\duplicates,未知,未知,未知,未知,partial
+sample_data\duplicates\duplicate_2.csv,duplicate_2.csv,.csv,CSV,120,2026-04-21 12:03:26,2026-04-21 12:03:26,sample_data\duplicates,未知,未知,未知,未知,partial
